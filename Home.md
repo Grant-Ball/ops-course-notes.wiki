@@ -1,2 +1,14 @@
-Welcome to the ops-course-notes wiki!
-this is a test
+# Welcome to the ops-course-notes wiki!
+**Ops Class 102**
+
+[Reading class 1](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-1)
+
+[Reading class 2](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-2)
+
+[Reading class 3](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-3)
+
+[Reading class 4](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-4)
+
+[Reading class 5](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-5)
+
+[Reading class 6](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-6)
