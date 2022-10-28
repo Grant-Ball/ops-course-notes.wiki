@@ -1,0 +1,7 @@
+A SSH is a way to securely connect to another computer in a separate location with another computer. It is much more secure than RDC (remote desktop connection) but it does not give you the graphical connection that RDC does. SSH will only give you the other computers Command line or terminal access. It is an encrypted and very secure way to transfer files and to do login protocols. To use SSH the computer you are trying to access will also have to have their firewall port open which is usually port 22 but can be switched to other ports.
+providing secure access for users and automated processes
+interactive and automated file transfers
+issuing remote commands
+managing network infrastructure and other mission-critical system components.
+Both computers must be sharing the same network for this to work and you must have the other computer's IP address, password, and username.
+RDP is similar to SSH where you are able to connect to a different computer on the same network and access/use it. The primary difference is that RDP gives you the graphics with the connection so you see the other computer's screen and can browse around like you are sitting in front of the computer itself. To use the RDP you have to have port 3389 open on the computer you plan on accessing. Then you open up the RDP program on your computer and enter the computer's IP address which will prompt you to enter the username and password. After you do that you should be able to access it.
