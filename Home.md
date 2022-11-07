@@ -12,4 +12,5 @@
 [Reading class 5](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-5)
 
 [Reading class 6](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-6)
+
 **Ops Class 201**
