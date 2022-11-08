@@ -15,6 +15,6 @@
 
 **Ops Class 201**
 
-[Reading class 1] (https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-1)
+[Reading class 1](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-1)
 
-[Reading class 2] (https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-2)
+[Reading class 2](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-2)
