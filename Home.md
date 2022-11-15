@@ -22,3 +22,11 @@
 [Reading class 3](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-3)
 
 [Reading class 4](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-4)
+
+[Reading class 5](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-5)
+
+[Reading class 6](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-6)
+
+[Reading class 7](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-7)
+
+[Reading class 8](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-8)
