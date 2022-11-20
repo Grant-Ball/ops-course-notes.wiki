@@ -32,3 +32,5 @@
 [Reading class 8](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-8)
 
 [Reading class 9](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-9)
+
+[Reading class 10](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-10)
