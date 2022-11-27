@@ -1,1 +1,3 @@
-Doing over the weekend
+Virtualization is the creation of a virtual, rather than actual, version of something. The concept of virtualization goes back to the 1960s, but it was popularized by VMWare in 1999 when it was introduced to cheap Intel® hardware, which allowed anyone to virtualize a traditional computer with all its resources. The same model eventually extended from desktops and servers to also cover the network, storage, data devices, as well applications (through app virtualization – software encapsulation from the underlying operating system). The Amazon IaaS cloud service model is characterized by delivering virtualized computer infrastructure in the form of a service. A good example of the virtualization of Amazon AWS services is Amazon Elastic Compute Cloud (EC2), which is essentially an IaaS service that provides virtual servers based on the Xen hypervisor. 
+
+Source: https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
