@@ -1,5 +1,5 @@
 # Welcome to the ops-course-notes wiki!
-**Ops Class 102**
+### Ops Class 102
 
 [Reading class 1](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-1)
 
@@ -13,7 +13,7 @@
 
 [Reading class 6](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-102-reading-6)
 
-**Ops Class 201**
+### Ops Class 201
 
 [Reading class 1](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-1)
 
@@ -42,3 +42,5 @@
 [Reading class 13](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-13)
 
 [Reading class 14](https://github.com/Grant-Ball/ops-course-notes/wiki/ops-201-reading-14)
+
+### Ops Class 301
